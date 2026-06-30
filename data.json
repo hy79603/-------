@@ -1,0 +1,45 @@
+{
+  "registrations": [
+    {
+      "id": 1,
+      "name": "周杰伦",
+      "phone": "19117698127",
+      "age": "",
+      "service": "concert",
+      "people": "1",
+      "message": "歌唱",
+      "createdAt": "2026-06-30T09:45:06.727Z",
+      "read": false
+    }
+  ],
+  "partners": [
+    {
+      "id": 1,
+      "name": "周杰伦",
+      "phone": "19117698127",
+      "org_name": "",
+      "cooperation_type": "franchise",
+      "message": "0",
+      "createdAt": "2026-06-30T09:52:31.811Z",
+      "read": false
+    }
+  ],
+  "contacts": [
+    {
+      "id": 1,
+      "name": "周杰伦",
+      "phone": "19117698127",
+      "message": "1",
+      "createdAt": "2026-06-30T09:45:19.226Z",
+      "read": false
+    },
+    {
+      "id": 2,
+      "name": "111",
+      "phone": "2222",
+      "message": "0",
+      "createdAt": "2026-06-30T09:51:38.642Z",
+      "read": false
+    }
+  ]
+}
